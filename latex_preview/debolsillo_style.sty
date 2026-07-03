@@ -1,0 +1,119 @@
+% debolsillo_style.sty - Estilos para previsualización formato libro de bolsillo
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{debolsillo_style}[2026/07/02 Estilos de novela de bolsillo tipo Debolsillo]
+
+% 1. Configuración de dimensiones de página (Formato Debolsillo: 12.5cm x 19.0cm)
+\RequirePackage[
+    paperwidth=12.5cm,
+    paperheight=19.0cm,
+    top=1.8cm,
+    bottom=1.8cm,
+    inner=1.8cm,
+    outer=1.2cm,
+    bindingoffset=0.2cm,
+    headheight=14pt,
+    headsep=0.4cm,
+    footskip=0.7cm
+]{geometry}
+
+% 2. Tipografía Premium (Garamond clásica) y Codificación
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[spanish,es-nodecimaldot,es-tabla]{babel}
+\RequirePackage{ebgaramond} % Fuente Garamond gratuita y muy refinada
+\RequirePackage{microtype}  % Mejoras de espaciado y justificación micro-tipográfica
+
+% 3. Configuración de Párrafo (Estilo Novela Clásica)
+\setlength{\parindent}{1.5em} % Sangría al inicio de cada párrafo
+\setlength{\parskip}{0pt}     % Sin espacio adicional entre párrafos
+\RequirePackage{setspace}
+\setstretch{1.12}             % Interlineado óptimo para Garamond pequeña
+
+% 4. Cabeceras y Pies de Página (fancyhdr)
+\RequirePackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{} % Limpiar estilos por defecto
+
+% Definición de cabeceras para páginas pares (left - par) e impares (right - impar)
+\fancyhead[CE]{\fontsize{8.5pt}{10pt}\selectfont\scshape Bogotá 2030: Archivo BOG-2030-ALFA} % Título del libro en páginas pares
+\fancyhead[CO]{\fontsize{8.5pt}{10pt}\selectfont\scshape\rightmark}                             % Capítulo en páginas impares
+\fancyfoot[C]{\fontsize{9pt}{11pt}\selectfont\thepage}                                          % Número de página abajo centrado
+
+% Estilo de línea de encabezado sutil
+\renewcommand{\headrulewidth}{0.2pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Redefinición del estilo de página 'plain' (para inicios de capítulo)
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyfoot[C]{\fontsize{9pt}{11pt}\selectfont\thepage} % Solo número de página al inicio de capítulo
+    \renewcommand{\headrulewidth}{0pt}
+}
+
+% 5. Formato de Títulos de Capítulo (titlesec)
+\RequirePackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\Large\filcenter\scshape}
+  {\filcenter\fontsize{9pt}{11pt}\selectfont\scshape Parte \thechapter}
+  {0.3pc}
+  {\filcenter\fontsize{14pt}{17pt}\selectfont\bfseries}
+\titlespacing*{\chapter}{0pt}{10pt}{20pt}
+
+% Formato para las secciones (Testimonios)
+\titleformat{\section}[block]
+  {\normalfont\fontsize{10.5pt}{13pt}\selectfont\filcenter\scshape\bfseries}
+  {}
+  {0pt}
+  {}
+\titlespacing*{\section}{0pt}{15pt}{10pt}
+
+% Formato para subsecciones
+\titleformat{\subsection}[block]
+  {\normalfont\fontsize{9.5pt}{12pt}\selectfont\filcenter\itshape}
+  {}
+  {0pt}
+  {}
+\titlespacing*{\subsection}{0pt}{10pt}{6pt}
+
+% 6. Letras Capitulares (lettrine)
+\RequirePackage{lettrine}
+\renewcommand{\LettrineFontHook}{\bfseries} % Fuente negrita para la capitular
+\setcounter{DefaultLines}{2}                % Altura de 2 líneas de texto
+\setlength{\DefaultFindent}{0.15em}         % Espacio horizontal entre capitular y texto
+\setlength{\DefaultSlope}{0pt}
+
+% 7. Notas al Pie de Página Elegantes
+\RequirePackage[hang,flushmargin]{footmisc} % Notas al pie alineadas y elegantes
+\setlength{\footnotemargin}{0.5em}
+\renewcommand{\footnoterule}{%
+  \kern -3pt
+  \hrule width 3.0cm height 0.3pt
+  \kern 2.7pt
+}
+
+% 8. Estilo de Diálogos (Guión Largo)
+\newcommand{\dialogo}{\textemdash\ }
+
+% 9. Portada Minimalista Estilo Novela Literaria
+\newcommand{\portadaDebolsillo}[3]{
+    \begin{titlepage}
+        \centering
+        \vspace*{2.0cm}
+        {\fontsize{9pt}{11pt}\selectfont\scshape Comisión de Memoria Histórica Global}\\[0.3cm]
+        {\fontsize{8pt}{10pt}\selectfont\scshape Subdivisión Región Andina}\\[1.5cm]
+        
+        \rule{4.0cm}{0.4pt}\\[0.8cm]
+        {\fontsize{18pt}{22pt}\selectfont\bfseries #1}\\[0.4cm]
+        {\fontsize{11pt}{14pt}\selectfont\itshape #2}\\[0.8cm]
+        \rule{4.0cm}{0.4pt}\\[2.5cm]
+        
+        {\fontsize{10pt}{12pt}\selectfont\scshape Documento Transcripto}\\[0.2cm]
+        {\fontsize{9pt}{11pt}\selectfont\itshape Archivo Magnético Desclasificado}\\[4.0cm]
+        
+        \vfill
+        {\fontsize{8.5pt}{10pt}\selectfont\scshape Imprenta de la Sabana — Bogotá}\\[0.1cm]
+        {\fontsize{8pt}{10pt}\selectfont Edición Conmemorativa 2034}
+    \end{titlepage}
+}
+
+\endinput

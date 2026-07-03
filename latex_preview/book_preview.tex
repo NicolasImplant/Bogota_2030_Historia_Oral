@@ -1,0 +1,59 @@
+% book_preview.tex - Archivo principal del manuscrito formateado como libro de bolsillo
+\documentclass[10pt,twoside]{book}
+\usepackage{debolsillo_style}
+
+\begin{document}
+
+% 1. Portada del Libro de Bolsillo
+\portadaDebolsillo{BOGOTÁ 2030}{Reporte de Historia Oral}{Archivo BOG-2030-ALFA}
+
+\frontmatter
+
+% 2. Página de Créditos / Advertencia Legal (Estilo debolsillo)
+\thispagestyle{empty}
+\vspace*{5.5cm}
+{\fontsize{7.5pt}{9pt}\selectfont\raggedright
+\textbf{Comisión de Memoria Histórica Global (Subdivisión Región Andina)}\\
+Transcripción desclasificada de archivos magnéticos.\\
+\copyright\ 2034, Editorial de la Sabana S.A.S.\\
+Colección de Bolsillo, volumen 415.\\[0.4cm]
+Todos los derechos reservados. No se permite la reproducción total o parcial de este documento ni su transmisión en cualquier forma o por cualquier medio sin el permiso previo por escrito del editor.\\[0.4cm]
+\textit{Impreso en Colombia -- Printed in Colombia}\\
+\textit{Composición tipográfica en fuente clásica EB Garamond de 10 puntos.}\\
+Este relato de ficción y sus personajes son de exclusiva naturaleza artística. Cualquier parecido con situaciones reales o personas vivas o muertas es pura coincidencia.
+}
+
+\cleardoublepage
+
+% 3. Nota Preliminar de la Comisión
+\thispagestyle{plain}
+\chapter*{Nota de la Comisión}
+\markboth{NOTA DE LA COMISIÓN}{NOTA DE LA COMISIÓN}
+\addcontentsline{toc}{chapter}{Nota de la Comisión}
+
+{\fontsize{9.5pt}{12.5pt}\selectfont
+El documento que el lector sostiene en sus manos representa uno de los hallazgos sociológicos más relevantes y desgarradores de la crisis biológica que asoló el centro y sur de Bogotá en el invierno de 2030. 
+
+Las grabaciones magnéticas originales fueron halladas en un dispositivo de almacenamiento encriptado, semi-sepultado en la intersección vial del sector de San Carlos en 2033. El aparato pertenecía a las pertenencias de un oficial técnico de drones no identificado. Tras un minucioso proceso de restauración de audio digital por parte de la Comisión, se logró rescatar estas tres voces que deponen en primera persona sobre la caída perimetral de los barrios del sur.
+
+Para respetar la integridad antropológica y documental, este volumen conserva los deícticos temporales, los modismos de la jerga popular bogotana, los giros sintácticos rústicos de los testigos, y las interrupciones del habla de los testimonios. Las notas de pie de página han sido agregadas por el transcriptor para desambiguar términos de cultura material o argot militar de la época.
+
+\begin{flushright}
+\textit{Comisión de Memoria Histórica Global\\Subdivisión Región Andina\\Febrero de 2034}
+\end{flushright}
+}
+
+\cleardoublepage
+
+% 4. Índice del Libro (Tabla de Contenidos)
+\thispagestyle{plain}
+\tableofcontents
+\cleardoublepage
+
+% 5. Cuerpo Principal (Historias y Testimonios)
+\mainmatter
+
+% Importar el archivo content.tex generado por el convertidor inteligente de Python
+\input{content.tex}
+
+\end{document}

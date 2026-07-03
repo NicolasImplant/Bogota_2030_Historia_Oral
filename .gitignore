@@ -1,0 +1,12 @@
+# Carpeta de PDFs generados por el usuario
+pdfs/
+
+# Archivos auxiliares de compilación de LaTeX
+latex_preview/*.pdf
+latex_preview/*.aux
+latex_preview/*.log
+latex_preview/*.toc
+latex_preview/*.out
+latex_preview/*.synctex.gz
+latex_preview/*.fls
+latex_preview/*.fdb_latexmk
