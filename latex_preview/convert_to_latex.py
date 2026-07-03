@@ -74,7 +74,12 @@ def hide_footnotes(text):
             r'perico\footnote{En Bogotá, café con una pequeña cantidad de leche, servido en taza pequeña. El transcriptor considera pertinente la aclaración, dado que el mismo término designa, en otros contextos del argot local, un estupefaciente. La señora Marta vendía café.}'
         ),
         (
-            r'maleza\.⁷',
+            r'teléfonos rugerizados⁷',
+            'XYZFTNRUGERIZADOXYZ',
+            r'teléfonos rugerizados\footnote{Dispositivos de resistencia de grado militar, entre los bienes más cotizados de la economía del trueque durante el colapso. Suelen contar con la certificación MIL-STD-810 del ejército estadounidense ---resisten caídas directas sobre concreto, vibraciones extremas, congelamiento y calor extremo--- y con sellado IP69K contra agua y polvo, superior al IP68 de los teléfonos comerciales: soportan chorros de agua a alta presión y vapor. Mientras un teléfono corriente traía baterías de 4.500 a 5.000 mAh, los rugerizados partían de los 6.000 mAh y algunos modelos superaban los 10.000 o 20.000 mAh, pensados para pasar días enteros en la montaña o en obra sin ver un cargador. Los de gama profesional ---como los de la marca CAT (Caterpillar)--- integraban herramientas ausentes en cualquier teléfono convencional: cámaras térmicas con tecnología FLIR, medidores láser de distancia, sensores de calidad del aire y linternas de alta potencia. Los modelos con cámara térmica adquirieron un valor particular tras la Noche N: eran la única forma barata de comprobar, a distancia, si un cuerpo conservaba temperatura.}'
+        ),
+        (
+            r'maleza\.⁸',
             'XYZFTNHOSPITALXYZ',
             r'maleza.\footnote{El pabellón original de la Fundación Hospital San Carlos fue levantado a finales de los años cuarenta como sanatorio para enfermos de tuberculosis, en lo que entonces era la periferia rural del sur de Bogotá. Cuando la institución construyó su torre moderna, el edificio fundacional quedó atrapado en un litigio de patrimonio arquitectónico que impedía tanto demolerlo como intervenirlo. La ciudad creció a su alrededor y el bosque lo reclamó. Los vecinos del sector lo llamaban, simplemente, ``las ruinas''.}'
         )

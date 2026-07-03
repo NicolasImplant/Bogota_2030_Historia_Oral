@@ -539,6 +539,29 @@ Corren.
 3. **La historia del rave en Centro Mayor:** capítulo propio; ahí cobran relevancia el local del primer piso y (potencialmente) el destino de Julián.
 4. **Red social canon: "flux"** (foros temáticos + servidores cerrados + video vertical, sin moderación). No volver a usar Reddit/Discord por nombre.
 
+### Reglas de lenguaje (aplican a todos los testimonios, todos los capítulos)
+- **"Tiros", nunca "disparos".** En la voz de los personajes, el sustantivo es siempre *tiros* ("empezaron los tiros", "dos tiros", "los tiros pararon en seco"). El verbo *disparar* sí se admite.
+- **Lenguaje despectivo hacia los infectados.** La gente les tiene terror, pero habla de ellos con desprecio, nunca con lástima: *gonorreas, porquerías, hijueputas, esas cosas* (como insulto, no como eufemismo genérico). Regla de matiz: cuando la frase es descriptiva y no un insulto, nombrarlos directamente ("los infectados"), no esconderlos tras "cosas". El desprecio es un mecanismo de defensa: nombrarlos con desprecio es la manera de no reconocer que fueron vecinos.
+- **"Las armas del Estado"**, no "de la patria". El Estado es el actor de este mundo: burocrático, algorítmico, sin épica.
+- **Mostrar, no explicar.** Prohibido cerrar una imagen fuerte con su moraleja ("ese silencio fue más elocuente que..."). La imagen se sostiene sola o se reescribe.
+
+### La antena de la Carrera 12G
+- **En la vida real existe, pero está a ras de piso**, dentro de los conjuntos, y no es visible desde lejos.
+- **Licencia narrativa deliberada:** en el relato se ve desde la esquina del portón azul como referencia en la distancia. Se mantiene visible.
+- **Los conjuntos y su antena son escenario previsto de capítulos futuros** ("ya andaremos aquí"): infraestructura de comunicaciones a nivel de calle, dentro del perímetro de las torres.
+
+### Yerlan: nacionalidad implícita
+- **No se menciona que es venezolano.** Se infiere por "chamo", por haber "llegado solo a Bogotá" y por el contexto migratorio de la ciudad. La frase "a este lado de la frontera" es toda la geografía que el texto concede.
+
+### Economía del trueque (canon transversal)
+- El dinero no vale nada. Lo cotizado es **lo útil**: teléfonos rugerizados (certificación MIL-STD-810, sellado IP69K, baterías de 6.000–20.000+ mAh; gama profesional tipo CAT con cámara térmica FLIR, medidor láser, sensores), power banks, antenas de internet satelital, linternas de trabajo, pilas, botas sin estrenar, cuchillas.
+- **Y siempre oro y joyas.** "Eso nunca cambia, así se esté acabando el mundo" (Jeison). El atavismo del valor es un rasgo del mundo, no una excepción.
+- **Las cámaras térmicas tienen valor estratégico particular:** los infectados no emiten calor (ver Reglas del Mundo). Un rugerizado con FLIR es la forma barata de comprobar a distancia si un cuerpo conserva temperatura. Semilla para capítulos futuros.
+
+### Doña Amparo y Luz Mery: el remordimiento
+- El cierre del arco no es una sentencia sobre Amparo sino **una falla de lectura de Luz Mery**: la señal estaba dada (entrar al colegio = entrar al patio donde incineraron a Yerlan), pero el afán de contar cabezas y ganar segundos no le permitió leerla. "Me faltó el tacto. Doña Amparo no se quedó a sellar una puerta. Se quedó con él."
+- Este remordimiento es material del personaje para capítulos futuros: Luz Mery procesa la culpa como error de percepción — la etiquetadora profesional que no supo etiquetar la escena que tenía enfrente.
+
 ---
 
 *Documento de trabajo — versión consolidada final + canon revisado del Capítulo I*
