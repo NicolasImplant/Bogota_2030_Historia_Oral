@@ -44,37 +44,37 @@ def hide_footnotes(text):
     # Lista de tuplas (patrón_regex, clave_placeholder, contenido_footnote)
     configs = [
         (
-            r'corrientazo¹',
+            r'corrientazo²',
             'XYZFTNACPMXYZ',
             r'corrientazo\footnote{También \textit{corriente} o, en registro humorístico, \textit{ACPM} (por el combustible diésel: el almuerzo entendido como recarga de energía para la jornada). Almuerzo económico y estandarizado ---sopa, principio, proteína, arroz, jugo--- ofrecido por establecimientos populares a los trabajadores presenciales de cualquier unidad de negocio. Unidad básica de la economía alimentaria bogotana prepandémica.}'
         ),
         (
-            r'SCADA⁷',
+            r'SCADA¹',
             'XYZFTNSCADAXYZ',
             r'SCADA\footnote{Sigla de \textit{Supervisory Control and Data Acquisition} (Control Supervisorio y Adquisición de Datos). Se refiere a los sistemas informáticos diseñados para supervisar, controlar y automatizar infraestructuras y procesos industriales complejos (como las redes de acueducto y la distribución de energía eléctrica) a distancia, operando de manera autónoma sin requerir personal humano continuo.}'
         ),
         (
-            r'sardinos²',
+            r'sardinos³',
             'XYZFTNSARDINOXYZ',
             r'sardinos\footnote{En el habla bogotana, adolescente o persona muy joven. El término no guarda relación alguna con la industria pesquera.}'
         ),
         (
-            r'flux³',
+            r'flux⁴',
             'XYZFTNFLUXXYZ',
             r'flux\footnote{Red social de tercera generación, dominante en la década de 2020, que combinaba foros de discusión temáticos, servidores comunitarios cerrados y video vertical de reproducción automática. Tras la Alerta Sanitaria de Nivel V operó sin ningún tipo de moderación de contenido, humana ni algorítmica.}'
         ),
         (
-            r'sótano\.⁴',
+            r'sótano\.⁵',
             'XYZFTNRUTINAXYZ',
             r'sótano.\footnote{Ronda rutinaria de aproximadamente treinta minutos que consistía en el conteo de los vehículos, la verificación de su estado y la búsqueda de movimientos en las cámaras. Ocasionalmente ingresaban animales de la calle ---ratas, gatos, perros pequeños, casi siempre perdidos y desorientados---, a los que se les daba agua antes de llamar a la línea distrital de atención animal. El deponente aclaró que no sabía si la línea seguía funcionando para esa fecha, ``pero la rutina es la rutina''.}'
         ),
         (
-            r'perico⁵',
+            r'perico⁶',
             'XYZFTNPERICOXYZ',
             r'perico\footnote{En Bogotá, café con una pequeña cantidad de leche, servido en taza pequeña. El transcriptor considera pertinente la aclaración, dado que el mismo término designa, en otros contextos del argot local, un estupefaciente. La señora Marta vendía café.}'
         ),
         (
-            r'maleza\.⁶',
+            r'maleza\.⁷',
             'XYZFTNHOSPITALXYZ',
             r'maleza.\footnote{El pabellón original de la Fundación Hospital San Carlos fue levantado a finales de los años cuarenta como sanatorio para enfermos de tuberculosis, en lo que entonces era la periferia rural del sur de Bogotá. Cuando la institución construyó su torre moderna, el edificio fundacional quedó atrapado en un litigio de patrimonio arquitectónico que impedía tanto demolerlo como intervenirlo. La ciudad creció a su alrededor y el bosque lo reclamó. Los vecinos del sector lo llamaban, simplemente, ``las ruinas''.}'
         )
