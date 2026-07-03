@@ -2,7 +2,7 @@ import os
 import re
 
 # Definición de rutas relativas
-INPUT_FILE = os.path.join("..", "Historia_Oral_Bogota_BOG-2030-ALFA_Final.md")
+INPUT_FILE = os.path.join("..", "Historia_Oral_Bogota_V4_Borrador.md")
 OUTPUT_FILE = "content.tex"
 
 def escape_latex_special_chars(text):
@@ -44,39 +44,39 @@ def hide_footnotes(text):
     # Lista de tuplas (patrón_regex, clave_placeholder, contenido_footnote)
     configs = [
         (
-            r'\\\*\(añadir nota al pie: desambiguacion de corrientazo, ACPM, almuerzo economico y estandarizado para trabajadores presenciales con salarios competitivos, y de cualquier unidad de negocio\)',
+            r'corrientazo¹',
             'XYZFTNACPMXYZ',
-            r'\footnote{ACPM / Corrientazo: Almuerzo económico y estandarizado muy popular en Bogotá para trabajadores de oficina o presenciales, típicamente compuesto por sopa, arroz, carne, ensalada y bebida.}'
+            r'corrientazo\footnote{También \textit{corriente} o, en registro humorístico, \textit{ACPM} (por el combustible diésel: el almuerzo entendido como recarga de energía para la jornada). Almuerzo económico y estandarizado ---sopa, principio, proteína, arroz, jugo--- ofrecido por establecimientos populares a los trabajadores presenciales de cualquier unidad de negocio. Unidad básica de la economía alimentaria bogotana prepandémica.}'
         ),
         (
-            r'\\\*\(nota al pie: desambiguar SCADA como sistema de supervision, control y adquisicion de datos para la automatizacion de servicios publicos\)',
+            r'SCADA⁷',
             'XYZFTNSCADAXYZ',
-            r'\footnote{SCADA: Sigla de \textit{Supervisory Control and Data Acquisition} (Control Supervisorio y Adquisición de Datos). Se refiere a los sistemas informáticos diseñados para supervisar, controlar y automatizar infraestructuras y procesos industriales complejos (como las redes de acueducto y la distribución de energía eléctrica) a distancia, operando de manera autónoma sin requerir personal humano continuo.}'
+            r'SCADA\footnote{Sigla de \textit{Supervisory Control and Data Acquisition} (Control Supervisorio y Adquisición de Datos). Se refiere a los sistemas informáticos diseñados para supervisar, controlar y automatizar infraestructuras y procesos industriales complejos (como las redes de acueducto y la distribución de energía eléctrica) a distancia, operando de manera autónoma sin requerir personal humano continuo.}'
         ),
         (
-            r'\(Nota al pie, que es sardino\?\)',
+            r'sardinos²',
             'XYZFTNSARDINOXYZ',
-            r'\footnote{Sardino: Expresión coloquial colombiana surgida a mediados del siglo XX para referirse a un adolescente o joven, equivalente a "muchacho" o "pelao".}'
+            r'sardinos\footnote{En el habla bogotana, adolescente o persona muy joven. El término no guarda relación alguna con la industria pesquera.}'
         ),
         (
-            r'\(nota al pie: red social inventada para la historia: combina la naturaleza de reddit con discord e instagram\)',
+            r'flux³',
             'XYZFTNFLUXXYZ',
-            r'\footnote{Flux: Red social ficticia que combinaba la lógica de foros abiertos, servidores de chat privado y publicaciones de video vertical para evadir la moderación algorítmica gubernamental en 2030.}'
+            r'flux\footnote{Red social de tercera generación, dominante en la década de 2020, que combinaba foros de discusión temáticos, servidores comunitarios cerrados y video vertical de reproducción automática. Tras la Alerta Sanitaria de Nivel V operó sin ningún tipo de moderación de contenido, humana ni algorítmica.}'
         ),
         (
-            r'\(nota al pie, rutinario 30 min, consiste en el conteo de vehiculos, su estados, y la busqueda movimientos, a veces se meten algunos animales de la calle, ratas, gatos, perros pequeños casi siempre pedidos y desorientados, les damos agua, y llamamos a la linea que atiende los casos, no sabia si funcionaba aun, pero la rutina es la rutina\)',
+            r'sótano\.⁴',
             'XYZFTNRUTINAXYZ',
-            r'\footnote{La rutina de la portería incluía el conteo nocturno de vehículos y la inspección de movimientos inusuales, además de dar cobijo ocasional a mascotas perdidas que huían del gélido asfalto bogotano.}'
+            r'sótano.\footnote{Ronda rutinaria de aproximadamente treinta minutos que consistía en el conteo de los vehículos, la verificación de su estado y la búsqueda de movimientos en las cámaras. Ocasionalmente ingresaban animales de la calle ---ratas, gatos, perros pequeños, casi siempre perdidos y desorientados---, a los que se les daba agua antes de llamar a la línea distrital de atención animal. El deponente aclaró que no sabía si la línea seguía funcionando para esa fecha, ``pero la rutina es la rutina''.}'
         ),
         (
-            r'\(desambiguar como el cafe con leche al pie de pagina\)',
+            r'perico⁵',
             'XYZFTNPERICOXYZ',
-            r'\footnote{Perico: Expresión colombiana para designar un café con leche pequeño, servido típicamente caliente en puestos de calle o panaderías locales.}'
+            r'perico\footnote{En Bogotá, café con una pequeña cantidad de leche, servido en taza pequeña. El transcriptor considera pertinente la aclaración, dado que el mismo término designa, en otros contextos del argot local, un estupefaciente. La señora Marta vendía café.}'
         ),
         (
-            r'\(Añadir una nota al pie con una reseña corta de porque el hospital de san carlos tiene un gemelo abandonado\)',
+            r'maleza\.⁶',
             'XYZFTNHOSPITALXYZ',
-            r'\footnote{El Hospital Antiguo de San Carlos, erigido en la década de 1940 para pacientes de tuberculosis pulmonar, quedó en abandono definitivo en los años 90 debido a litigios patrimoniales y falta de presupuesto, siendo fagocitado por el Bosque de San Carlos.}'
+            r'maleza.\footnote{El pabellón original de la Fundación Hospital San Carlos fue levantado a finales de los años cuarenta como sanatorio para enfermos de tuberculosis, en lo que entonces era la periferia rural del sur de Bogotá. Cuando la institución construyó su torre moderna, el edificio fundacional quedó atrapado en un litigio de patrimonio arquitectónico que impedía tanto demolerlo como intervenirlo. La ciudad creció a su alrededor y el bosque lo reclamó. Los vecinos del sector lo llamaban, simplemente, ``las ruinas''.}'
         )
     ]
     
@@ -144,6 +144,17 @@ def main():
     for line in lines:
         line_strip = line.strip()
         
+        # Detener la lectura si llegamos a la sección de notas al pie finales
+        if "NOTAS DEL TRANSCRIPTOR" in line_strip:
+            if current_paragraph:
+                p_text = " ".join(current_paragraph)
+                p_text = process_paragraph_text(p_text)
+                if lettrine_next_paragraph:
+                    p_text = apply_lettrine(p_text)
+                latex_content.append(p_text + "\n\n")
+                current_paragraph = []
+            break
+            
         # Saltar las líneas de preámbulo iniciales del documento hasta encontrar la Parte I
         if in_preamble:
             if "## **PARTE I" in line_strip:
